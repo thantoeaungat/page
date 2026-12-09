@@ -1,0 +1,10 @@
+Apps Script > Project Settings > Script Properties
+
+APPSHEET_APP_ID = YOUR_APPSHEET_APP_ID
+APPSHEET_ACCESS_KEY = YOUR_APPSHEET_APPLICATION_ACCESS_KEY
+APPSHEET_TABLE_NAME = Orders
+ADMIN_USERNAME = your-admin-username
+ADMIN_PASSWORD_HASH = SHA256_HASH_FROM_hashPasswordForSetup
+VOUCHER_FOLDER_ID = (optional Google Drive folder ID)
+
+Do not put the AppSheet access key in index.html.
